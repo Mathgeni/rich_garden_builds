@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-11T00:00+05:00">
+<shop>
+<name>RichGarden</name>
+<company>RichGarden</company>
+<url>https://richgarden.kz/</url>
+<currencies><currency id="KZT" rate="1"/></currencies>
+<categories>
+<category id="1">Хвойные растения</category>
+<category id="11" parentId="1">Пихта</category>
+<category id="12" parentId="1">Ель</category>
+<category id="13" parentId="1">Можжевельник</category>
+<category id="14" parentId="1">Сосна</category>
+<category id="15" parentId="1">Туя</category>
+<category id="2">Лиственные деревья и кустарники</category>
+</categories>
+<offers>
+<offer id="c2" available="true">
+<name>Пихта Айсберг</name>
+<url>https://richgarden.kz/catalogue/pihta/aysberg/</url>
+<price from="true">65000</price>
+<currencyId>KZT</currencyId>
+<categoryId>11</categoryId>
+<picture>https://richgarden.kz/assets/plants/c2-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Карликовая пихта с подушковидной кроной и закрученной хвоей, у которой видна серебристо-белая нижняя сторона. Издалека кажется, что растение покрыто инеем.</description>
+<param name="Группа">Пихта</param>
+<param name="Размер">контейнер 10 л</param>
+</offer>
+<offer id="c3" available="true">
+<name>Ель Глаука Глобоза</name>
+<url>https://richgarden.kz/catalogue/yel/glauca-globosa/</url>
+<price from="true">25000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c3-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Карликовая голубая ель с плотной округлой кроной и серебристо-голубой хвоей, которая сохраняет цвет круглый год.</description>
+<param name="Латинское название">Picea pungens &apos;Glauca Globosa&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c4" available="true">
+<name>Ель Обыкновенная</name>
+<url>https://richgarden.kz/catalogue/yel/obyknovennaya/</url>
+<price from="true">30000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c4-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Классическая ель с тёмно-зелёной хвоей и правильной пирамидальной кроной. Из неё получаются ветрозащитные полосы, высокие живые изгороди и своя новогодняя ель на участке.</description>
+<param name="Латинское название">Picea abies</param>
+<param name="Группа">Ель</param>
+<param name="Размер">контейнер 20 л, 100–120 см</param>
+</offer>
+<offer id="c5" available="true">
+<name>Ель Изели Фастигиата</name>
+<url>https://richgarden.kz/catalogue/yel/iseli-fastigiata/</url>
+<price from="true">70000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c5-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Узкоколонновидная голубая ель: ветви направлены вверх и прижаты к стволу, поэтому дерево занимает мало места по ширине.</description>
+<param name="Латинское название">Picea pungens &apos;Iseli Fastigiate&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">из грунта</param>
+</offer>
+<offer id="c6" available="true">
+<name>Ель Блю Даймонд</name>
+<url>https://richgarden.kz/catalogue/yel/blue-diamond/</url>
+<price from="true">100000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c6-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Голубая ель с правильной конической кроной и насыщенно-голубой хвоей, одна из самых декоративных форм колючей ели.</description>
+<param name="Латинское название">Picea pungens &apos;Blue Diamond&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">из грунта, 220–350 см</param>
+</offer>
+<offer id="c7" available="true">
+<name>Ель Хупси</name>
+<url>https://richgarden.kz/catalogue/yel/hoopsii/</url>
+<price from="true">75000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c7-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Одна из самых голубых колючих елей: серебристо-голубая, почти белёсая хвоя и плотная широкая пирамида.</description>
+<param name="Латинское название">Picea pungens &apos;Hoopsii&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">из грунта</param>
+</offer>
+<offer id="c8" available="true">
+<name>Ель Белобок</name>
+<url>https://richgarden.kz/catalogue/yel/bialobok/</url>
+<price from="true">30000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c8-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Польский сорт колючей ели с необычным весенним эффектом: молодые побеги кремово-белые, а к лету становятся серебристо-голубыми.</description>
+<param name="Латинское название">Picea pungens &apos;Bialobok&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c9" available="true">
+<name>Ель Супер Блю</name>
+<url>https://richgarden.kz/catalogue/yel/super-blue/</url>
+<price from="true">8000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c9-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Колючая ель, отобранная за интенсивный голубой цвет хвои: стройное коническое дерево для акцента или аллеи.</description>
+<param name="Латинское название">Picea pungens &apos;Super Blue&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">контейнер 2 л</param>
+</offer>
+<offer id="c10" available="true">
+<name>Ель Глаука</name>
+<url>https://richgarden.kz/catalogue/yel/glauca/</url>
+<price from="true">50000</price>
+<currencyId>KZT</currencyId>
+<categoryId>12</categoryId>
+<picture>https://richgarden.kz/assets/plants/c10-1.webp</picture>
+<picture>https://richgarden.kz/assets/plants/c10-2.webp</picture>
+<picture>https://richgarden.kz/assets/plants/c10-3.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Ель колючая Глаука — голубая форма колючей ели с серебристо-голубой хвоей. Крупномеры из грунта высотой 2–3,5 м. Самая надёжная ель для Алматы: выдерживает жару, сухой воздух и морозы.</description>
+<param name="Латинское название">Picea pungens &apos;Glauca&apos;</param>
+<param name="Группа">Ель</param>
+<param name="Размер">из грунта, 200–350 см</param>
+</offer>
+<offer id="c11" available="true">
+<name>Можжевельник Мун Глоу</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/moonglow/</url>
+<price from="true">24000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c11-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Скальный можжевельник с широкой пирамидальной кроной и серебристо-голубой хвоей. Название сорта переводится как «лунное сияние».</description>
+<param name="Латинское название">Juniperus scopulorum &apos;Moonglow&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">из грунта, от 160 см</param>
+</offer>
+<offer id="c12" available="true">
+<name>Можжевельник Минт Джулеп</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/mint-julep/</url>
+<price from="true">4000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c12-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Раскидистый можжевельник с дугообразными ветвями и ярко-зелёной «мятной» хвоей.</description>
+<param name="Латинское название">Juniperus × pfitzeriana &apos;Mint Julep&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 2 л, 20 см, Ø 30–40 см</param>
+</offer>
+<offer id="c13" available="true">
+<name>Можжевельник Олд Голд</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/old-gold/</url>
+<price from="true">4000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c13-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Компактный раскидистый можжевельник с золотисто-жёлтой хвоей, которая не теряет цвет даже зимой.</description>
+<param name="Латинское название">Juniperus × pfitzeriana &apos;Old Gold&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 2 л</param>
+</offer>
+<offer id="c15" available="true">
+<name>Можжевельник Андорра Компакта</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/andorra-compact/</url>
+<price from="true">13000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c15-1.webp</picture>
+<picture>https://richgarden.kz/assets/plants/c15-2.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Компактный вариант стелющегося можжевельника Андорра: плотная подушка серо-зелёной хвои, зимой лилово-фиолетовая.</description>
+<param name="Латинское название">Juniperus horizontalis &apos;Andorra Compact&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c16" available="true">
+<name>Можжевельник Блю Чип</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/blue-chip/</url>
+<price from="true">8000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c16-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Низкий стелющийся можжевельник с серебристо-голубой хвоей, которая зимой приобретает сиреневый оттенок.</description>
+<param name="Латинское название">Juniperus horizontalis &apos;Blue Chip&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c17" available="true">
+<name>Можжевельник Блю Арроу</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/blue-arrow/</url>
+<price from="true">3000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c17-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Узкий колонновидный можжевельник «голубая стрела»: ровная вертикаль высотой 4–5 м при ширине меньше метра.</description>
+<param name="Латинское название">Juniperus scopulorum &apos;Blue Arrow&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 2 л, 20–30 см</param>
+</offer>
+<offer id="c18" available="true">
+<name>Можжевельник Блю Карпет</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/blue-carpet/</url>
+<price from="true">13000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c18-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Чешуйчатый можжевельник, который стелется плоским «голубым ковром» колючей серебристо-голубой хвои.</description>
+<param name="Латинское название">Juniperus squamata &apos;Blue Carpet&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 7,5 л</param>
+</offer>
+<offer id="c19" available="true">
+<name>Можжевельник Глаука</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/glauca/</url>
+<price from="true">4000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c19-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Горизонтальный можжевельник с длинными стелющимися побегами и сизо-голубой хвоей.</description>
+<param name="Латинское название">Juniperus horizontalis &apos;Glauca&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 2 л</param>
+</offer>
+<offer id="c20" available="true">
+<name>Можжевельник Скай Рокет</name>
+<url>https://richgarden.kz/catalogue/mozhevelnik/skyrocket/</url>
+<price from="true">6000</price>
+<currencyId>KZT</currencyId>
+<categoryId>13</categoryId>
+<picture>https://richgarden.kz/assets/plants/c20-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Самый известный колонновидный можжевельник: узкая сизо-голубая «ракета».</description>
+<param name="Латинское название">Juniperus scopulorum &apos;Skyrocket&apos;</param>
+<param name="Группа">Можжевельник</param>
+<param name="Размер">контейнер 5 л, 90–110 см</param>
+</offer>
+<offer id="c21" available="true">
+<name>Сосна Грин Тауэр</name>
+<url>https://richgarden.kz/catalogue/sosna/green-tower/</url>
+<price from="true">40000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c21-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Колонновидная чёрная сосна с длинной тёмно-зелёной хвоей: стройная «зелёная башня» для вертикального акцента.</description>
+<param name="Латинское название">Pinus nigra &apos;Green Tower&apos;</param>
+<param name="Группа">Сосна</param>
+<param name="Размер">из грунта, от 200 см</param>
+</offer>
+<offer id="c22" available="true">
+<name>Сосна Горная</name>
+<url>https://richgarden.kz/catalogue/sosna/gornaya/</url>
+<price from="true">40000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c22-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Горная сосна — многоствольный кустарник или небольшое дерево с густой тёмно-зелёной хвоей, одно из самых неприхотливых хвойных.</description>
+<param name="Латинское название">Pinus mugo</param>
+<param name="Группа">Сосна</param>
+<param name="Размер">из грунта</param>
+</offer>
+<offer id="c23" available="true">
+<name>Сосна Горная Муго</name>
+<url>https://richgarden.kz/catalogue/sosna/gornaya-mugo/</url>
+<price from="true">12000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c23-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Низкорослая разновидность горной сосны с округлой плотной кроной, которую легко держать в нужном размере.</description>
+<param name="Латинское название">Pinus mugo var. mughus</param>
+<param name="Группа">Сосна</param>
+<param name="Размер">контейнер 4 л, 20–30 см, Ø 60 см</param>
+</offer>
+<offer id="c24" available="true">
+<name>Сосна Горная Винтер Голд</name>
+<url>https://richgarden.kz/catalogue/sosna/winter-gold/</url>
+<price from="true">25000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c24-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Карликовая горная сосна, которая меняет цвет: летом хвоя зелёная, а к зиме становится золотисто-жёлтой.</description>
+<param name="Латинское название">Pinus mugo &apos;Winter Gold&apos;</param>
+<param name="Группа">Сосна</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c25" available="true">
+<name>Сосна Веймутова</name>
+<url>https://richgarden.kz/catalogue/sosna/veymutova/</url>
+<price from="true">20000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c25-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Веймутова сосна — быстрорастущее дерево с длинной мягкой голубовато-зелёной хвоей, собранной по пять игл в пучке.</description>
+<param name="Латинское название">Pinus strobus</param>
+<param name="Группа">Сосна</param>
+<param name="Размер">150–300 см</param>
+</offer>
+<offer id="c26" available="true">
+<name>Сосна Ваттерери</name>
+<url>https://richgarden.kz/catalogue/sosna/watereri/</url>
+<price from="true">25000</price>
+<currencyId>KZT</currencyId>
+<categoryId>14</categoryId>
+<picture>https://richgarden.kz/assets/plants/c26-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Медленнорастущая форма обыкновенной сосны с плотной округлой кроной и сизо-голубой хвоей.</description>
+<param name="Латинское название">Pinus sylvestris &apos;Watereri&apos;</param>
+<param name="Группа">Сосна</param>
+</offer>
+<offer id="c27" available="true">
+<name>Туя Смарагд</name>
+<url>https://richgarden.kz/catalogue/tuya/smaragd/</url>
+<price from="true">3500</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c27-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Самая популярная туя для живой изгороди: узкая коническая крона и изумрудная хвоя, которая не буреет зимой.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Smaragd&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 2 л, 40–50 см</param>
+</offer>
+<offer id="c28" available="true">
+<name>Туя Голден Смарагд</name>
+<url>https://richgarden.kz/catalogue/tuya/golden-smaragd/</url>
+<price from="true">6000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c28-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Золотистая версия туи Смарагд: такая же стройная коническая крона, но с жёлто-зелёной хвоей.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Golden Smaragd&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 7,5 л, 60–70 см</param>
+</offer>
+<offer id="c29" available="true">
+<name>Туя Брабант</name>
+<url>https://richgarden.kz/catalogue/tuya/brabant/</url>
+<price from="true">8000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c29-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Быстрорастущая туя с широкой конической кроной: лучший выбор, когда изгородь нужна высокой и как можно скорее.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Brabant&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 15 л, 90–110 см</param>
+</offer>
+<offer id="c30" available="true">
+<name>Туя Голден Глоб</name>
+<url>https://richgarden.kz/catalogue/tuya/golden-globe/</url>
+<price from="true">10000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c30-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Шаровидная туя с золотисто-жёлтой хвоей, которая держит форму без стрижки.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Golden Globe&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 12 л, 80 см</param>
+</offer>
+<offer id="c31" available="true">
+<name>Туя Глобоза</name>
+<url>https://richgarden.kz/catalogue/tuya/globosa/</url>
+<price from="true">10000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c31-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Шаровидная туя с плотной зелёной хвоей, классика для бордюров и регулярных садов.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Globosa&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">из грунта, 40–50 см</param>
+</offer>
+<offer id="c32" available="true">
+<name>Туя Глобоза Компакта</name>
+<url>https://richgarden.kz/catalogue/tuya/globosa-compacta/</url>
+<price from="true">6000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c32-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Карликовая шаровидная туя: ещё компактнее обычной Глобозы и держит аккуратный шар без стрижки.</description>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 5 л</param>
+</offer>
+<offer id="c33" available="true">
+<name>Туя Вудварди</name>
+<url>https://richgarden.kz/catalogue/tuya/woodwardii/</url>
+<price from="true">6000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c33-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Туя с широкой округло-яйцевидной кроной и ярко-зелёной хвоей, растущей плоскими веерами.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Woodwardii&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 7,5 л</param>
+</offer>
+<offer id="c34" available="true">
+<name>Туя Колумна</name>
+<url>https://richgarden.kz/catalogue/tuya/columna/</url>
+<price from="true">6000</price>
+<currencyId>KZT</currencyId>
+<categoryId>15</categoryId>
+<picture>https://richgarden.kz/assets/plants/c34-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Колонновидная туя с тёмно-зелёной блестящей хвоей, которая сохраняет цвет зимой.</description>
+<param name="Латинское название">Thuja occidentalis &apos;Columna&apos;</param>
+<param name="Группа">Туя</param>
+<param name="Размер">контейнер 7,5 л</param>
+</offer>
+<offer id="d1" available="true">
+<name>Вейгела Бристоль Руби</name>
+<url>https://richgarden.kz/catalogue/listvennye/veygela-bristol-ruby/</url>
+<price from="true">15000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d1-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Обильно цветущий кустарник с рубиново-красными колокольчатыми цветками в мае–июне.</description>
+<param name="Латинское название">Weigela &apos;Bristol Ruby&apos;</param>
+<param name="Группа">Лиственные</param>
+</offer>
+<offer id="d3" available="true">
+<name>Гортензия метельчатая</name>
+<url>https://richgarden.kz/catalogue/listvennye/gortenziya-metelchataya/</url>
+<price from="true">25000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d3-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Метельчатая гортензия — самая выносливая из гортензий: крупные конусовидные соцветия с июля до осени. В питомнике несколько сортов разных оттенков.</description>
+<param name="Латинское название">Hydrangea paniculata</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">из грунта, 100–150 см</param>
+</offer>
+<offer id="d4" available="true">
+<name>Дерен</name>
+<url>https://richgarden.kz/catalogue/listvennye/deren/</url>
+<price from="true">3500</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d4-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Дерен белый — неприхотливый кустарник с пёстрой или зелёной листвой и ярко-красными побегами, которые украшают сад зимой.</description>
+<param name="Латинское название">Cornus alba</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">контейнер 3 л, 60–80 см</param>
+</offer>
+<offer id="d5" available="true">
+<name>Каштан</name>
+<url>https://richgarden.kz/catalogue/listvennye/kashtan/</url>
+<price from="true">20000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d5-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Конский каштан — крупное тенистое дерево с пальчатыми листьями и белыми «свечами» соцветий в мае, один из символов алматинских улиц.</description>
+<param name="Латинское название">Aesculus hippocastanum</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">из грунта, от 150 см</param>
+</offer>
+<offer id="d6" available="true">
+<name>Кольквиция</name>
+<url>https://richgarden.kz/catalogue/listvennye/kolkvitsiya/</url>
+<price from="true">15000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d6-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Кольквиция прелестная — кустарник с дугообразными ветвями, который в конце мая и в июне сплошь покрывается нежно-розовыми колокольчиками.</description>
+<param name="Латинское название">Kolkwitzia amabilis</param>
+<param name="Группа">Лиственные</param>
+</offer>
+<offer id="d8" available="true">
+<name>Сирень</name>
+<url>https://richgarden.kz/catalogue/listvennye/siren/</url>
+<price from="true">25000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d8-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Сирень обыкновенная — классический весенний кустарник с ароматными соцветиями в мае.</description>
+<param name="Латинское название">Syringa vulgaris</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">из грунта</param>
+</offer>
+<offer id="d9" available="true">
+<name>Форзиция</name>
+<url>https://richgarden.kz/catalogue/listvennye/forzitsiya/</url>
+<price from="true">15000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d9-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Форзиция зацветает одной из первых: в марте–апреле, ещё до появления листьев, ветви сплошь покрываются ярко-жёлтыми цветками.</description>
+<param name="Латинское название">Forsythia × intermedia</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">контейнер 15 л</param>
+</offer>
+<offer id="d10" available="true">
+<name>Чубушник (жасмин)</name>
+<url>https://richgarden.kz/catalogue/listvennye/chubushnik/</url>
+<price from="true">15000</price>
+<currencyId>KZT</currencyId>
+<categoryId>2</categoryId>
+<picture>https://richgarden.kz/assets/plants/d10-1.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<description>Чубушник, или садовый жасмин, в июне покрывается белыми цветками с сильным сладким ароматом.</description>
+<param name="Латинское название">Philadelphus coronarius</param>
+<param name="Группа">Лиственные</param>
+<param name="Размер">контейнер 15 л</param>
+</offer>
+</offers>
+</shop>
+</yml_catalog>

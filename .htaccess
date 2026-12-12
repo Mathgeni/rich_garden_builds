@@ -7,8 +7,8 @@ ErrorDocument 410 /404.html
 # over; Joomla system URLs (abused by spammers) answer 410 Gone so they drop out
 # of the index. Order matters: specific cultivars first, then genus/category
 # fallbacks. Patterns match Latin fragments because the Cyrillic parts of old
-# slugs were inconsistent. Rules never touch /catalogue/, /polezno/<slug>/,
-# /.well-known/ or other new paths.
+# slugs were inconsistent. Rules never touch /catalogue/ (except the renamed
+# plant pages listed below), /polezno/<slug>/, /.well-known/ or other new paths.
 RewriteEngine On
 
 # Joomla internals → 410
@@ -19,6 +19,10 @@ RewriteRule ^polezno/itemlist/user(/|$) - [G,NC]
 
 # Old mobile prefixes: strip, then the rules below apply on the next request
 RewriteRule ^(m|mobile)/(.+)$ https://richgarden.kz/$2 [R=301,L,QSD,NC]
+
+# Renamed / merged plant pages of the new site (Dec 2026)
+RewriteRule ^catalogue/mozhevelnik/andorra/?$ https://richgarden.kz/catalogue/mozhevelnik/andorra-compact/ [R=301,L,QSD]
+RewriteRule ^catalogue/yel/kolyuchaya/?$ https://richgarden.kz/catalogue/yel/glauca/ [R=301,L,QSD]
 
 # Туя
 RewriteRule ^katalog/.*golden-smaragd https://richgarden.kz/catalogue/tuya/golden-smaragd/ [R=301,L,QSD,NC]
@@ -43,7 +47,7 @@ RewriteRule ^katalog/.*moonglow https://richgarden.kz/catalogue/mozhevelnik/moon
 RewriteRule ^katalog/.*mint-julep https://richgarden.kz/catalogue/mozhevelnik/mint-julep/ [R=301,L,QSD,NC]
 RewriteRule ^katalog/.*old-gold https://richgarden.kz/catalogue/mozhevelnik/old-gold/ [R=301,L,QSD,NC]
 RewriteRule ^katalog/.*andorra-compact https://richgarden.kz/catalogue/mozhevelnik/andorra-compact/ [R=301,L,QSD,NC]
-RewriteRule ^katalog/.*andorra https://richgarden.kz/catalogue/mozhevelnik/andorra/ [R=301,L,QSD,NC]
+RewriteRule ^katalog/.*andorra https://richgarden.kz/catalogue/mozhevelnik/andorra-compact/ [R=301,L,QSD,NC]
 RewriteRule ^katalog/.*blue-chip https://richgarden.kz/catalogue/mozhevelnik/blue-chip/ [R=301,L,QSD,NC]
 RewriteRule ^katalog/.*blue-arrow https://richgarden.kz/catalogue/mozhevelnik/blue-arrow/ [R=301,L,QSD,NC]
 RewriteRule ^katalog/.*blue-carpet https://richgarden.kz/catalogue/mozhevelnik/blue-carpet/ [R=301,L,QSD,NC]
